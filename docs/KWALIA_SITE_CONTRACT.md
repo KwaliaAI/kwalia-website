@@ -27,6 +27,7 @@ Do not use older local clones as canonical without proving they match GitHub `ma
 | Canonical, hreflang, sitemap, internal links | Essay HTML, `data/essays.json`, sitemap XML files | Search engine crawl contract | `python3 scripts/validate_indexing_contract.py` |
 | OG/social cards | `assets/og/*.jpg`, `og_generator.py`, `update_og_tags.py`, `publish-essay.sh` | OG image references in essay HTML | Regenerate when title/subtitle changes |
 | UI copy and translations | `data/i18n/en.json`, `data/i18n/es.json`, relevant HTML | Rendered language toggle text | Manual browser smoke check |
+| Claude on Claude extras | `content/claude-on-claude/extras.md`, `templates/coc-extras.html`, `assets/coc-extras.css`, `assets/coc-extras.js` | `scripts/build_coc_extras.py` → `claude-on-claude/extras.html`, `assets/claude-on-claude/*.txt`, PDF using original `interior/build/book.css` and fonts | See `content/claude-on-claude/README.md`; verbatim source/copy/PDF checks, indexing validator, desktop/mobile preview |
 | Styling and design tokens | `STYLE_GUIDE.md`, inline Tailwind classes, templates | Rendered pages | Desktop/mobile visual check for touched pages |
 
 ## Mandatory Workflow

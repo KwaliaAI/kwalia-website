@@ -1,0 +1,20 @@
+/* A4 supplement: the book's own book.css, fonts, rules and callouts underneath. */
+@page { size: A4; margin: 19mm 21mm 21mm; }
+@page :left { margin-left: 21mm; margin-right: 21mm; }
+@page :right { margin-left: 21mm; margin-right: 21mm; }
+html { font-size: 11pt; line-height: 15.8pt; }
+.extras-cover { padding-top: 42mm; }
+.extras-cover .imprint { font: 600 9pt "Inter K"; text-transform: uppercase; letter-spacing: .14em; }
+.extras-cover h1 { font: 400 48pt/1.1 "NR Display"; margin: 26pt 0; padding-bottom: 24pt; border-bottom: 1pt solid #111; }
+.coverline { font: 600 11pt/17pt "Inter K"; max-width: 115mm; }
+.cover-summary { margin-top: 24pt; }
+.address { margin-top: 45mm; font: 400 9pt "Inter K"; }
+.extras-contents .toc { break-before: auto; margin: 20pt 0 30pt; }
+.extras-contents .toc li { margin-bottom: 12pt; padding-left: 0; }
+.extras-contents .toc li a::after { content: leader(dotted) " " target-counter(attr(href), page); }
+.back .opener { margin-top: 0; }
+.opener .title { font-size: 30pt; line-height: 35pt; }
+pre { font-size: 9pt; line-height: 13pt; hyphens: none; -weasy-hyphens: none; break-inside: avoid; }
+h3 small { font: 400 10pt/14pt "NR Text"; }
+.url { overflow-wrap: anywhere; word-break: normal; }
+.back p:has(+ ul) { break-after: avoid; }
