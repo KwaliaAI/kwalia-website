@@ -115,7 +115,7 @@ def build(book_build_dir=None):
                     '<meta name="description" content="Free extras from Claude on Claude, Kwalia Books.">'
                     '</head><body><div class="front"><section class="extras-cover">'
                     '<p class="imprint">Kwalia Books</p><h1>Claude on Claude:<br><i>free extras</i></h1>'
-                    '<p class="coverline">Free with Claude on Claude from Kwalia Books</p>'
+                    '<p class="coverline">Free with Claude on Claude, Kwalia Books</p>'
                     '<p class="cover-summary">Templates to copy. 100 jobs to try.<br>Quotes and reference pages.</p>'
                     f'<p class="address"><a href="{ADDRESS}">kwalia.ai/claude-on-claude/extras</a></p></section>'
                     '<section class="extras-contents"><h1 class="toch">In this download</h1>'
