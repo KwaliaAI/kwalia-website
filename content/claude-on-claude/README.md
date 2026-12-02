@@ -15,8 +15,13 @@ Extract SHA256 (terminal blank lines trimmed):
 The manuscript was being edited concurrently; the four selected sections were
 checked again against the current manuscript before delivery.
 
-No separate B1 practice files existed under that project folder at extraction;
-the manuscript's printed practice pages are not fabricated into new files.
+B1 practice files added on Founder publication order, 2 December. `practice.md`
+is the verbatim B1 extract. Rebuild with the existing WeasyPrint Python:
+`python scripts/build_coc_practice.py`, then `python scripts/build_coc_extras.py`.
+The ZIP and individual links include all 18 named documents plus 20 letter
+records. The letters contain only B1's sender/date/subject, and the tenancy
+only its printed extract; no missing body text is invented. The care summary
+retains its planted error. `practice-manifest.json` records source/file hashes.
 
 Run `python3 scripts/build_coc_extras.py` to rebuild HTML and the two UTF-8 text
 downloads. Requires the existing Python Markdown package. Both text downloads

@@ -98,6 +98,7 @@ def build(book_build_dir=None):
                               f'<div class="label">{key}</div><h1 class="title" data-run="{key}">'
                               f'{safe_title}</h1></div>{rendered}</section>')
     template = (ROOT / "templates/coc-extras.html").read_text()
+    template = template.replace("{{PRACTICE}}", (ROOT / "content/claude-on-claude/practice-links.html").read_text())
     page = template.replace("{{CONTENTS}}", "\n".join(contents)).replace("{{SECTIONS}}", "\n".join(web_sections))
     page_dir = ROOT / "claude-on-claude"
     page_dir.mkdir(exist_ok=True)

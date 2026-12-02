@@ -1,0 +1,28 @@
+Date paid,Invoice,Customer,Amount,How
+1 Sept,INV-1031,Mr P. Walsh,£85.00,Card
+4 Sept,INV-1034,Mr D. Price,£120.00,Card
+8 Sept,INV-1036,Mrs S. Bell,£60.00,Card
+10 Sept,INV-1038,Mr and Mrs Lowe,£85.00,Card
+15 Sept,INV-1032,Hollinsford Lettings,£70.00,Bank transfer
+19 Sept,INV-1042,Mrs M. Grant,£110.00,Card
+23 Sept,INV-1045,Mrs L. Chen,£85.00,Bank transfer
+24 Sept,INV-1047,Mr G. Ellis,£175.00,Card
+29 Sept,INV-1050,Mr B. Shaw,£70.00,Card
+30 Sept,INV-1035,The Red Lion,£380.00,Bank transfer
+30 Sept,INV-1044,Mr T. Fenwick,"£2,380.00",Bank transfer
+2 Oct,INV-1033,Mrs A. Okafor,"£1,640.00",Bank transfer
+7 Oct,INV-1037,Mill Lane Garage,"£2,150.00",Bank transfer
+9 Oct,INV-1039,Hollinsford Lettings,£140.00,Bank transfer
+10 Oct,INV-1040,Mr K. Adebayo,"£1,920.00",Bank transfer
+14 Oct,INV-1046,Hollin Dental Practice,£815.00,Bank transfer
+16 Oct,INV-1043,St Anne's Church Hall,£640.00,Bank transfer
+20 Oct,INV-1053,Mr and Mrs Darby,"£3,450.00",Bank transfer
+23 Oct,INV-1048,Mrs R. Patel,"£1,290.00",Bank transfer
+27 Oct,INV-1051,Willowbrook Nursery,"£1,080.00",Bank transfer
+28 Oct,INV-1055,Mrs F. Noble,"£3,780.00",Bank transfer
+4 Nov,INV-1054,Hollinsford Cricket Club,"£2,895.00",Bank transfer
+5 Nov,INV-1059,Mrs H. Moss,£85.00,Card
+6 Nov,INV-1049,Mrs J. Kaur,£200.00,Bank transfer (part payment)
+13 Nov,INV-1056,The Old Bakery Flats,"£3,365.00",Bank transfer
+18 Nov,INV-1057,Mr J. Osei,"£3,554.00",Bank transfer
+24 Nov,INV-1060,Hollinsford Lettings,£210.00,Bank transfer
