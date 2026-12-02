@@ -1,0 +1,211 @@
+B2. Every Copy this template
+
+
+Here they are in the order the chapters give them. Copy one out, fill in the gaps, and keep it somewhere you can find it.
+
+The Five Basics card (chapter 2)
+
+THE FIVE BASICS
+1. Practise on made-up files first.
+2. Upload a copy. Keep the original.
+3. Take out what the job doesn't need: account and card
+   numbers, passwords, ID numbers, health details, other
+   people's names. Work papers: only what my employer allows.
+4. I chose my training setting on: ____ (date).
+   Incognito keeps a chat out of my list.
+   It does not make private papers safe.
+5. A summary is not advice.
+   Dates, amounts, names: I check them against the paper.
+   What I owe, my rights, money, health, legal:
+   I ask the organisation or an adviser.
+
+The Five-Line Brief (chapter 4)
+
+THE FIVE-LINE BRIEF
+1. Who I am and who this is for:
+2. What I need:
+3. Why (what's behind it, what matters most):
+4. What done looks like (length, tone, format, must include):
+5. Before you start, ask me any questions you need answered.
+   If you're unsure about a fact, say so. Don't guess.
+(Short examples go underneath. A long document goes first:
+attach it, or paste it above line 1.)
+
+Interview Me (chapter 4)
+
+INTERVIEW ME
+I need help with: [one line].
+Before you write anything, interview me. Ask me one question
+at a time, up to eight questions, about what you need to know
+to do this well. When you have enough, tell me what you
+understood in a few lines, and wait for me to say "go".
+
+The Document Question (chapter 5)
+
+THE DOCUMENT QUESTION
+The document is attached: [name].
+My question: [one question].
+1. First, quote the exact passages that answer it, with the
+   clause, page or heading each comes from.
+2. Then answer in plain words, using only those passages.
+3. If the document doesn't answer it, say "the document
+   doesn't say". Don't fill the gap from general knowledge.
+4. Mark anything about money, rights or deadlines with
+   "CHECK WITH A PERSON".
+5. End with a section headed "Not covered here / questions
+   to ask": what my question needs that the document
+   doesn't say, and what I should ask.
+
+The Checker (chapter 6)
+
+THE CHECKER
+Attached: a draft, and the original papers it came from.
+Check the draft against the papers, point by point.
+For each point in the draft, say:
+- MATCHES, with the passage that supports it.
+- WRONG, with the passage that shows what it should say.
+- NOT IN THE PAPERS.
+Then list anything important in the papers that the draft
+left out.
+Also check: [anything particular, or delete this line].
+List problems only. Don't rewrite the draft.
+
+Project Starter (chapter 9)
+
+PROJECT STARTER  (save as About_this_project.txt)
+Key facts (what it's for, who, where, when):
+Where things stand now:
+Tone and format for answers:
+
+My Safety Card (chapter 12)
+
+MY SAFETY CARD
+I connect only: ____________________ (and why)
+I'll use it for: ___________________
+KEEP OUT (never connect or upload): bank and card accounts,
+  health records, passwords, ______________, ____________
+Auto mode stays off. I approve each action.
+  I never approve a send.
+Research: not in chats where my email is connected.
+If something feels off (odd sites, strange requests, talk
+  about things I didn't ask for): I stop, and disconnect.
+
+Approval Rules (chapter 15)
+
+APPROVAL RULES
+Job: ______________________
+Claude may: read ______. Make new files in ______.
+  Rename files in ______ (a copy).
+Claude must ask before: anything outside this folder.
+  Opening any website. Using any connected account.
+Claude never: sends, spends, deletes, signs, or fills in a
+  form for me. I do those.
+Approval mode: Manually approve, for any job that can send,
+  spend, delete or reach outside its folder.
+How I'll check it's done right: ____________________
+If something feels off: I stop the task.
+
+The Hand-over Brief (chapter 16)
+
+THE HAND-OVER BRIEF
+Goal: ______________________
+Work only in: ______________ (one folder)
+Limits: don't delete anything. Don't open websites. Don't
+  use any connected account. Ask before anything I haven't
+  listed here.
+Done looks like: ____________________
+When you finish, tell me: what you did, file by file.
+  Anything you weren't sure of. Anything you skipped.
+What I'll check: ____________________
+
+The Monday Briefing (chapter 17)
+
+THE MONDAY BRIEFING
+Work only in: Office_weekly
+Read: Marsh_invoices_2026.xlsx and Payments_received.csv,
+  and the most recent earlier Briefing_ file, if there is
+  one.
+Write one new file in Office_weekly, named
+  Briefing_YYYY-MM-DD.txt with today's date. In it:
+As of: today's date.
+Files last updated: the date each of the two files was
+  last saved.
+1. Every invoice not fully paid: number, customer, amount
+   owed, due date, overdue or not yet due as of today.
+2. The overdue total.
+3. What changed since the last briefing. If there is no
+   earlier briefing, write: "No earlier briefing: this one
+   is the starting point."
+4. Anything you weren't sure of.
+Don't email anyone. Don't change, move or delete any file.
+Just write the briefing.
+
+Three Skill starters (chapter 19). Each one goes in its own folder, in a file called SKILL.md. The folder has the same name as the name line.
+
+---
+name: marsh-quote
+description: Writes a customer quote for Marsh Plumbing &
+  Heating from the price list. Use when Linda asks for a
+  quote, an estimate or a price for a job.
+---
+Use only prices from Marsh_price_list.pdf in this Skill's
+folder (all include VAT). List each item with its price,
+then the total. Never add a call-out charge unless Linda
+says it's a call-out. Tone: like Email_tone_1_quote.txt in
+this Skill's folder: friendly, short paragraphs. End with:
+phone 01632 960418, and "Linda, Marsh Plumbing & Heating".
+If a job isn't on the price list, say so and ask Linda for
+the price.
+
+---
+name: marsh-chaser
+description: Drafts a polite reminder for an unpaid invoice
+  for Marsh Plumbing & Heating. Use when Linda asks for a
+  chaser or a payment reminder.
+---
+Include: invoice number, amount owed, date issued, date due,
+how to pay (bank transfer, details on the invoice, or card
+by phone on 01632 960418). If part is paid, thank them for
+it and give the amount still owed. Never mention late fees.
+First reminder: warm. Second: warm and firm. Draft only.
+Linda sends it.
+
+---
+name: one-page-summary
+description: Summarises a contract, terms or long letter on
+  one page with the source of every point. Use when asked to
+  summarise a document or explain terms.
+---
+First quote the passages you rely on, with clause or page.
+Then give no more than eight points in plain words, each
+ending with its clause or page. If the document doesn't say
+something, write "the document doesn't say". Mark anything
+about money, rights or deadlines "CHECK WITH A PERSON".
+
+Notes for the Next Session (chapter 20)
+
+NOTES FOR THE NEXT SESSION  (Progress_notes.txt)
+Job:
+Done so far (item by item):
+Decisions made (and why):
+Still to do, in order:
+Questions waiting for me:
+Files to use:
+
+The CLAUDE.md Note (chapter 21)
+
+# CLAUDE.md for Marsh_web_page
+This folder is a one-page website for Marsh Plumbing &
+Heating, a four-person firm in Hollinsford.
+Use only facts from Marsh_price_list.pdf and the details
+below. Never invent prices, reviews, awards or claims.
+Details: Unit 3, Mill Lane Yard, Hollinsford HF1 3QA.
+Phone 01632 960418. office@marshplumbing.example.
+Open Monday to Friday, 8am to 5pm.
+Keep it one page, plain and easy to read, large text.
+The page is one file, index.html. Put everything in it.
+No scripts, no forms, no links to other websites, nothing
+loaded from the internet. Don't install anything.
+Never make or change a file in this folder. Show me the
+full text of index.html in the chat. I'll save it myself.
+Never put anything online.
