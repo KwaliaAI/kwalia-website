@@ -250,7 +250,8 @@ class BooksBuilderTests(unittest.TestCase):
                  "draft_metadata": {"cover_collection_number": 9}}
         future = {**self.row, "title_id": "not-live", "date_published": "2027-01-01",
                   "channel_delivery_status": {}, "draft_metadata": {"site_listing": {"visible": True}}}
-        books, _ = generate([older, future, newer], self.overlay)
+        overlay = {k: v for k, v in self.overlay.items() if k != "announcement_id"}
+        books, _ = generate([older, future, newer], overlay)
         self.assertEqual(books[0]["id"], "next-release")
         self.assertEqual(books[0]["announcement"], {
             "en": "Next registered title · Volume 9 of New Citizenships",
@@ -259,6 +260,24 @@ class BooksBuilderTests(unittest.TestCase):
         html = announcement_html('<a id="latest-release" href="#old" class="rail">Old</a>', books)
         self.assertIn('href="#next-release"', html)
         self.assertIn(books[0]["announcement"]["en"], html)
+
+    def test_pinned_announcement_survives_a_newer_live_title(self):
+        older = {**self.row, "date_published": "2026-11-13", "series_title": "New Citizenships"}
+        newer = {**self.row, "title_id": "next-release", "title": "Next registered title",
+                 "date_published": "2026-12-03", "series_title": "New Citizenships"}
+        books, _ = generate([older, newer], {**self.overlay, "announcement_id": older["title_id"]})
+        self.assertEqual(books[0]["id"], "next-release")
+        self.assertNotIn("announcement", books[0])
+        pinned = next(b for b in books if b.get("announcement"))
+        self.assertEqual(pinned["id"], older["title_id"])
+        html = announcement_html('<a id="latest-release" href="#old">Old</a>', books)
+        self.assertIn('#' + older["title_id"], html)
+
+    def test_new_purchased_isbn_block(self):
+        from build_books_json import dashed
+        self.assertEqual(dashed("9781996014172"), "978-1-996014-17-2")
+        with self.assertRaises(ValueError):
+            dashed("9781234567890")
 
     def test_live_print_outgrows_pending_ebook_only_limit_without_unverified_links(self):
         self.row.update(isbn_pb="9781917717908", isbn_hc="9781917717915",
@@ -279,10 +298,14 @@ class BooksBuilderTests(unittest.TestCase):
         self.assertNotIn("catalogueOrder", html)
         latest = next(b for b in books if b.get("announcement"))
         self.assertEqual(latest["status"], "published")
-        self.assertFalse(any(b.get("datePublished", "") > latest["datePublished"]
-                             for b in books if b["status"] == "published"
-                             and b.get("siteVisible") is not False
-                             and b["imprint"] not in ("Fiction", "Kwalia Bliss")))
+        overlay = json.loads((ROOT / "data/books.overrides.json").read_bytes())
+        if overlay.get("announcement_id"):
+            self.assertEqual(latest["id"], overlay["announcement_id"])
+        else:
+            self.assertFalse(any(b.get("datePublished", "") > latest["datePublished"]
+                                 for b in books if b["status"] == "published"
+                                 and b.get("siteVisible") is not False
+                                 and b["imprint"] not in ("Fiction", "Kwalia Bliss")))
 
 
 if __name__ == "__main__":
