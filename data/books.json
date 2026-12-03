@@ -21,11 +21,27 @@
     },
     "formats": [
       {
+        "type": "hardcover",
+        "isbn": "978-1-996014-15-8"
+      },
+      {
+        "type": "paperback",
+        "isbn": "978-1-996014-16-5"
+      },
+      {
         "type": "ebook",
         "isbn": "978-1-996014-17-2"
       }
     ],
     "prices": [
+      {
+        "type": "hardcover",
+        "amount": "£24.99"
+      },
+      {
+        "type": "paperback",
+        "amount": "£11.99"
+      },
       {
         "type": "ebook",
         "amount": "£4.99"
@@ -35,9 +51,11 @@
     "stores": [
       {
         "name": "Amazon",
-        "url": "https://www.amazon.com/dp/B0HTKH9DPL",
+        "url": "https://www.amazon.com/dp/1996014153",
         "type": "book",
-        "format": "ebook"
+        "format": "hardcover",
+        "isbn": "9781996014158",
+        "evidence": "docs/launch/2026-12-03-vol6-day1/day1-public-uk-hc.json"
       }
     ]
   },
