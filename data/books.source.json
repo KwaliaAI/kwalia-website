@@ -1,10 +1,10 @@
 {
   "catalogue_repository": "https://github.com/KwaliaAI/catalog",
-  "catalogue_commit": "a63b69b07eadb78d4b9cc6d6ecea1ff34606001d",
+  "catalogue_commit": "2402329bd510134fafd57c8106e48a0f656ba04e",
   "catalogue_file": "data/catalog.json",
-  "catalogue_sha256": "ca4fe40124eff2c91b0051814d6352dc016b47690060e7a672e4b16fcf540465",
-  "overlay_sha256": "b413812b12355219e361eacb134817f86efe4a2cc9ace0da275e47074ada23d7",
-  "books_sha256": "cfed266a940bbc4e9cbdb99f29755e6ab1727a0765a489e37653e12937681fd0",
+  "catalogue_sha256": "2b2df0fd6b21b6f7a9f2eb79f131e46b78e4ec72be44d41387af570df4c87a94",
+  "overlay_sha256": "ca5c7edc7f0502c27c4115754b747b449ac02599b2d4aa89d6737ac4253aeede",
+  "books_sha256": "417ae9aa317709633879f24ab44ad01579965ddfb948f3ef4a30520e7392d844",
   "decisions": [
     {
       "id": "udair",
@@ -286,6 +286,16 @@
     },
     {
       "id": "ailgl-006-uk-ai-law",
+      "included": true,
+      "visible": true,
+      "channels": [
+        "amazon-kdp"
+      ],
+      "legacyVisible": false,
+      "deferred_update_authority": "Founder3Dec Guides commission: change nothing else on the site. Retain the deployed Volume6 synopsis until its separate website-copy commission. Current catalogue text remains canonical and unchanged."
+    },
+    {
+      "id": "claude-on-claude",
       "included": true,
       "visible": true,
       "channels": [

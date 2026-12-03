@@ -60,6 +60,62 @@
     ]
   },
   {
+    "id": "claude-on-claude",
+    "imprint": "Guides",
+    "datePublished": "2026-12-02",
+    "title": {
+      "en": "Claude on Claude: A Beginner's Guide to Claude, From Your First Chat to Letters, Documents and Everyday Jobs Done Right"
+    },
+    "authors": [
+      "Kwalia Books"
+    ],
+    "coverImage": {
+      "en": "assets/9781996014141.jpg"
+    },
+    "synopsis": {
+      "en": "The step-by-step guide to Claude, built on Anthropic's own advice.\n\nClaude on Claude teaches you to use Claude, the AI assistant made by Anthropic, for the paperwork and jobs of everyday life: letters, bills, contracts, quotes, lists and plans. It starts at your first chat.\n\nHow it teaches\n\nThe book follows one made-up, ordinary person, Linda, who is moving her mother into a sheltered flat and helping run her brother's small plumbing firm. In each chapter you watch her do one real job with Claude, then you do the same job yourself, on practice papers printed in the book, so nothing private is at risk. Numbered steps and drawings of the screen show you where to click.\n\nWhat you'll learn\n\n- how to ask so the answer fits your situation\n- how to work with letters, photos and long documents, and get the exact passage behind every point\n- how to catch Claude's mistakes before they go out under your name\n- what to keep private, and the setting that decides whether your chats train Claude\n- how to get finished tables and checklists back as Word or PDF files\n- how to give each part of your life its own workspace\n- why you run out of messages, and how to make them last\n\nPart Two goes further, still in plain steps: connecting your email and calendar safely, handing Claude a folder of files, setting up a job that runs every week, and saving instructions you use again and again.\n\nWhere it comes from\n\nEvery step was checked against Anthropic's own help pages and guides, and every source is listed at the back with the date it was read. Anthropic's advice on getting the best from Claude is quoted word for word. The book also says plainly where Claude falls short.\n\nAt the back: practice papers for every job, a glossary, and answers to the ten questions everyone asks. Free with the book: a download with 100 everyday jobs ready to paste in, every template, and all of Anthropic's advice in one place.\n\nSeven questions at the front tell you which chapter to start from.\n\nIndependent guide, not made or endorsed by Anthropic."
+    },
+    "formats": [
+      {
+        "type": "hardcover",
+        "isbn": "978-1-996014-13-4"
+      },
+      {
+        "type": "paperback",
+        "isbn": "978-1-996014-12-7"
+      },
+      {
+        "type": "ebook",
+        "isbn": "978-1-996014-14-1"
+      }
+    ],
+    "prices": [
+      {
+        "type": "hardcover",
+        "amount": "£21.99"
+      },
+      {
+        "type": "paperback",
+        "amount": "£14.99"
+      },
+      {
+        "type": "ebook",
+        "amount": "£7.99"
+      }
+    ],
+    "status": "published",
+    "stores": [
+      {
+        "name": "Amazon",
+        "url": "https://www.amazon.com/dp/1996014137",
+        "type": "book",
+        "format": "hardcover",
+        "isbn": "9781996014134",
+        "evidence": "docs/launch/2026-12-03-claude-on-claude/README.md"
+      }
+    ]
+  },
+  {
     "id": "openai-model-spec",
     "imprint": "New Citizenships",
     "datePublished": "2026-11-13",
