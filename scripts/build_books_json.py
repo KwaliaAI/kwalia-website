@@ -57,6 +57,9 @@ def release_fields(row):
 
 def latest_announcement(books):
     """Reuse the established title · Volume N of SERIES pattern in EN/ES."""
+    latest = next((b for b in books if b.get("announcement")), None)
+    if latest is not None:
+        return latest, latest["announcement"]
     latest = next((b for b in books if b["status"] == "published" and b.get("datePublished")
                    and b.get("siteVisible") is not False
                    and b["imprint"] not in ("Kwalia Bliss", "Fiction")), None)
@@ -102,7 +105,7 @@ def live_channels(row):
 
 def dashed(isbn):
     digits = str(isbn).replace("-", "")
-    if len(digits) != 13 or not digits.isdigit() or not digits.startswith("9781917717"):
+    if len(digits) != 13 or not digits.isdigit() or not digits.startswith(("9781917717", "9781996014")):
         raise ValueError(f"ISBN outside the verified Kwalia prefix: {isbn}")
     return f"{digits[:3]}-{digits[3]}-{digits[4:10]}-{digits[10:12]}-{digits[12]}"
 
@@ -331,7 +334,8 @@ def generate(rows, overlay):
     books.sort(key=lambda row: row.get("datePublished", "")
                if row["status"] == "published" and row["imprint"] not in ("Kwalia Bliss", "Fiction")
                else "", reverse=True)
-    latest = latest_announcement(books)
+    announcement_id = overlay.get("announcement_id")
+    latest = latest_announcement([b for b in books if b["id"] == announcement_id] if announcement_id else books)
     if latest:
         latest[0]["announcement"] = latest[1]
     return books, decisions

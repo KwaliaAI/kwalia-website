@@ -1,10 +1,10 @@
 {
   "catalogue_repository": "https://github.com/KwaliaAI/catalog",
-  "catalogue_commit": "04e16e9d4e1c883115393aff160193bdc68c733e",
+  "catalogue_commit": "236101f970e5307aa2c5bb8ba28807c54a11259e",
   "catalogue_file": "data/catalog.json",
-  "catalogue_sha256": "6cb514fda5e1f736f2ff0e50d5ce101633162384bf560ae17a434b0092227c8d",
-  "overlay_sha256": "6a688ba0eead8b7374fe523af7a9336d58907ac956be2764ffaf6e39d7cfa4ca",
-  "books_sha256": "df73acb52c2054cc0d1d337aad84b81aed8d0c7f1c695b4ebe0d4a3f1ec6d604",
+  "catalogue_sha256": "ed16ccfedcf89c9d79c811723aa6e90a7969c9d730febf1d615263b6745b955e",
+  "overlay_sha256": "b413812b12355219e361eacb134817f86efe4a2cc9ace0da275e47074ada23d7",
+  "books_sha256": "971b8311a44eef8052fff0c4841409c128fe948c4be03cc55dc6042b8eed7835",
   "decisions": [
     {
       "id": "udair",
@@ -142,6 +142,11 @@
       "reason": "other imprint"
     },
     {
+      "id": "hailey-boone-005-dry-spell",
+      "included": false,
+      "reason": "other imprint"
+    },
+    {
       "id": "casey-blake-001-wrong-side-of-the-ice",
       "included": false,
       "reason": "other imprint"
@@ -255,6 +260,35 @@
       "visible": true,
       "channels": [
         "bookwire",
+        "amazon-kdp"
+      ],
+      "legacyVisible": false
+    },
+    {
+      "id": "bliss-008-the-rim",
+      "included": false,
+      "reason": "other imprint"
+    },
+    {
+      "id": "bliss-009-the-radio-room",
+      "included": false,
+      "reason": "other imprint"
+    },
+    {
+      "id": "bliss-010-the-cable-room",
+      "included": false,
+      "reason": "other imprint"
+    },
+    {
+      "id": "bliss-002-machines-purring-8h",
+      "included": false,
+      "reason": "no approved English synopsis"
+    },
+    {
+      "id": "ailgl-006-uk-ai-law",
+      "included": true,
+      "visible": true,
+      "channels": [
         "amazon-kdp"
       ],
       "legacyVisible": false
