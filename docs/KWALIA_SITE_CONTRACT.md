@@ -222,3 +222,9 @@ Undo via the introducing website and catalogue merge reverts through normal CI.
 ## Approved defensive-copy sweep —18November2026
 
 Vera’s table A rows3–16 and B2 are applied verbatim, including homepage HTML fallbacks. The Apophenia forthcoming synopsis changes in the retained legacy overlay and its snapshot hash; published title synopses stay on hold. Store-link corrections have separate approval in section C.
+
+## Guides collection —3December2026
+
+Guides (ES Guías) follows the existing collection-anchor pattern: /#guides and /es#guides, shared buildBookCardHTML and the existing per-book hash/modal. A presentation imprint Guides assigns practical guides to this shelf without creating a retail series. Exclude those entries from New Citizenships so each book appears on one shelf. No standalone collection route or fragment sitemap entries are created; sitemap discovery continues through the homepage. Claude on Claude's English description is approved v2 verbatim, with the existing English fallback in ES. All three ISBNs/prices are shown, with one hardcover Amazon button under the standing store rule; the existing pattern has no secondary Amazon-format buttons.
+
+This commission retains the deployed Volume6 synopsis through the existing deferred_updates overlay (now permitting synopsis) because the catalogue received a separate approved copy update after the last site deploy. Remove this bounded hold when that website-copy update is commissioned; no catalogue copy is reverted.

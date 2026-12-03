@@ -213,6 +213,7 @@
             <div class="hidden md:flex items-center space-x-8">
                 <a href="#fiction" class="font-f2 nav-link-highlight" data-key="nav.fiction">Fiction</a>
                 <a href="#catalogue" class="font-f2 nav-link-highlight" data-key="nav.catalogue">Non-Fiction</a>
+                <a href="#guides" class="font-f2 nav-link-highlight" data-key="nav.guides">Guides</a>
                 <a href="#bliss" class="font-f2 nav-link-highlight" data-key="nav.bliss">Kwalia Bliss</a>
                 <a href="#heteronyms" class="font-f2 nav-link-highlight" data-key="nav.heteronyms">Heteronyms</a>
                 <a href="/essays/" class="font-f2 nav-link-highlight" data-key="nav.essays">Essays</a>
@@ -236,6 +237,7 @@
         <div id="mobile-menu" class="hidden md:hidden bg-c4 pb-4">
             <a href="#fiction" class="block py-2 px-6 text-sm font-f2 mobile-nav-link" data-key="nav.fiction">Fiction</a>
             <a href="#catalogue" class="block py-2 px-6 text-sm font-f2 mobile-nav-link" data-key="nav.catalogue">Non-Fiction</a>
+            <a href="#guides" class="block py-2 px-6 text-sm font-f2 mobile-nav-link" data-key="nav.guides">Guides</a>
             <a href="#bliss" class="block py-2 px-6 text-sm font-f2 mobile-nav-link" data-key="nav.bliss">Kwalia Bliss</a>
             <a href="#heteronyms" class="block py-2 px-6 text-sm font-f2 mobile-nav-link" data-key="nav.heteronyms">Heteronyms</a>
             <a href="/essays/" class="block py-2 px-6 text-sm font-f2 mobile-nav-link" data-key="nav.essays">Essays</a>
@@ -320,6 +322,17 @@
                 </div>
                 <div id="ailgl-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     </div>
+            </div>
+        </section>
+
+        <section id="guides" class="section-padding bg-gray-50 hidden">
+            <div class="container mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="font-f1 text-4xl md:text-5xl font-bold" data-key="catalogue_guides.title">Guides</h2>
+                    <p class="font-f2 text-lg mt-4 max-w-2xl mx-auto" data-key="catalogue_guides.subtitle">Plain-English guides to working with AI.</p>
+                </div>
+                <div id="guides-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                </div>
             </div>
         </section>
 
@@ -676,6 +689,31 @@
                 });
             }
 
+            function renderGuides(lang) {
+                const section = document.getElementById('guides');
+                const container = document.getElementById('guides-container');
+                if (!section || !container) return;
+
+                const guideBooks = bookCatalogue
+                    .filter(book => book.imprint === 'Guides');
+
+                if (guideBooks.length === 0) {
+                    section.classList.add('hidden');
+                    container.innerHTML = '';
+                    return;
+                }
+
+                section.classList.remove('hidden');
+                container.innerHTML = guideBooks.map(book => buildBookCardHTML(book, lang)).join('');
+
+                container.querySelectorAll('.book-item').forEach(item => {
+                    item.addEventListener('click', (e) => {
+                        const book = bookCatalogue.find(b => b.id === e.currentTarget.dataset.bookId);
+                        if (book) openBookModal(book, lang);
+                    });
+                });
+            }
+
             function renderBliss(lang) {
                 const section = document.getElementById('bliss');
                 const container = document.getElementById('bliss-container');
@@ -713,7 +751,7 @@
                 catalogueContainer.innerHTML = '';
                 // AI Law & Governance Library titles render in their own #ailgl series block,
                 // so keep them out of the New Citizenships grid to avoid double-listing.
-                const catalogueBooks = bookCatalogue.filter(book => book.imprint !== 'AI Law & Governance Library' && book.imprint !== 'Kwalia Bliss');
+                const catalogueBooks = bookCatalogue.filter(book => book.imprint !== 'AI Law & Governance Library' && book.imprint !== 'Kwalia Bliss' && book.imprint !== 'Guides');
                 // The generator supplies publication-date order.
                 catalogueBooks.forEach(book => {
                     catalogueContainer.innerHTML += buildBookCardHTML(book, lang);
@@ -1166,6 +1204,7 @@
 
                 renderCatalogue(lang);
                 renderAILGL(lang);
+                renderGuides(lang);
                 renderBliss(lang);
                 renderFiction(lang);
                 renderHeteronyms(lang);

@@ -315,7 +315,7 @@ def generate(rows, overlay):
     for book in books:
         hold = overlay.get("deferred_updates", {}).get(book["id"])
         if hold:
-            if set(hold["fields"]) - {"status", "siteVisible", "stores"}:
+            if set(hold["fields"]) - {"status", "siteVisible", "stores", "synopsis"}:
                 raise ValueError("Unsupported deferred site field")
             book.update(hold["fields"])
             decision = next(d for d in decisions if d["id"] == book["id"])
