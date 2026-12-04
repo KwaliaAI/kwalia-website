@@ -445,6 +445,72 @@
     ]
   },
   {
+    "id": "ailgl-002-ai-bill-of-rights",
+    "imprint": "AI Law & Governance Library",
+    "datePublished": "2026-11-02",
+    "seriesNumber": 2,
+    "volume": 2,
+    "title": {
+      "en": "Blueprint for an AI Bill of Rights",
+      "es": null
+    },
+    "authors": [
+      "Kwalia Books"
+    ],
+    "coverImage": {
+      "en": "assets/ailgl-blue-2026-11-20-v2.jpg"
+    },
+    "synopsis": {
+      "en": "FIVE PRINCIPLES FOR AN AUTOMATED AGE\n\nIn October 2022 the White House Office of Science and Technology Policy set down what every American should be able to expect from the automated systems that increasingly decide who gets hired, housed, treated, and heard. Its answer takes the form of five protections, from safe and effective systems to the right to a human alternative when an automated decision goes wrong.\n\nThis edition reproduces the unabridged text, including the technical companion that turns each principle into concrete expectations for the people who build, deploy, and govern these systems, and the full record of the year of public consultation behind it.\n\nThe Blueprint is non-binding by design, and it has shaped how the United States argues about rights, fairness, and accountability in the age of artificial intelligence. Read it here in full, at first hand and in the source.\n\nThe AI Law & Governance Library collects the world's foundational laws and governance texts on artificial intelligence in clean, durable reference editions. This is Volume 2.",
+      "es": null
+    },
+    "formats": [
+      {
+        "type": "hardcover",
+        "isbn": "978-1-917717-70-0"
+      },
+      {
+        "type": "paperback",
+        "isbn": "978-1-917717-71-7"
+      },
+      {
+        "type": "ebook",
+        "isbn": "978-1-917717-72-4"
+      }
+    ],
+    "prices": [
+      {
+        "type": "hardcover",
+        "amount": "£24.99"
+      },
+      {
+        "type": "paperback",
+        "amount": "£11.99"
+      },
+      {
+        "type": "ebook",
+        "amount": "£4.99"
+      }
+    ],
+    "status": "published",
+    "stores": [
+      {
+        "name": "Amazon",
+        "url": "https://www.amazon.com/dp/1917717709",
+        "type": "book",
+        "format": "hardcover",
+        "isbn": "9781917717700",
+        "evidence": "docs/reconciliation/2026-11-18-amazon-hardbacks.json#ailgl-002-ai-bill-of-rights"
+      },
+      {
+        "name": "Storytel",
+        "url": "https://www.storytel.com/fi/books/blueprint-for-an-ai-bill-of-rights-making-automated-systems-work-for-the-american-people-15586904",
+        "type": "book",
+        "format": "ebook"
+      }
+    ]
+  },
+  {
     "id": "ailgl-001-eu-ai-act",
     "imprint": "AI Law & Governance Library",
     "volume": 1,
@@ -969,71 +1035,6 @@
       }
     ],
     "siteVisible": false
-  },
-  {
-    "id": "ailgl-002-ai-bill-of-rights",
-    "imprint": "AI Law & Governance Library",
-    "seriesNumber": 2,
-    "volume": 2,
-    "title": {
-      "en": "Blueprint for an AI Bill of Rights",
-      "es": null
-    },
-    "authors": [
-      "Kwalia Books"
-    ],
-    "coverImage": {
-      "en": "assets/ailgl-blue-2026-11-20-v2.jpg"
-    },
-    "synopsis": {
-      "en": "FIVE PRINCIPLES FOR AN AUTOMATED AGE\n\nIn October 2022 the White House Office of Science and Technology Policy set down what every American should be able to expect from the automated systems that increasingly decide who gets hired, housed, treated, and heard. Its answer takes the form of five protections, from safe and effective systems to the right to a human alternative when an automated decision goes wrong.\n\nThis edition reproduces the unabridged text, including the technical companion that turns each principle into concrete expectations for the people who build, deploy, and govern these systems, and the full record of the year of public consultation behind it.\n\nThe Blueprint is non-binding by design, and it has shaped how the United States argues about rights, fairness, and accountability in the age of artificial intelligence. Read it here in full, at first hand and in the source.\n\nThe AI Law & Governance Library collects the world's foundational laws and governance texts on artificial intelligence in clean, durable reference editions. This is Volume 2.",
-      "es": null
-    },
-    "formats": [
-      {
-        "type": "hardcover",
-        "isbn": "978-1-917717-70-0"
-      },
-      {
-        "type": "paperback",
-        "isbn": "978-1-917717-71-7"
-      },
-      {
-        "type": "ebook",
-        "isbn": "978-1-917717-72-4"
-      }
-    ],
-    "prices": [
-      {
-        "type": "hardcover",
-        "amount": "£24.99"
-      },
-      {
-        "type": "paperback",
-        "amount": "£11.99"
-      },
-      {
-        "type": "ebook",
-        "amount": "£4.99"
-      }
-    ],
-    "status": "published",
-    "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717709",
-        "type": "book",
-        "format": "hardcover",
-        "isbn": "9781917717700",
-        "evidence": "docs/reconciliation/2026-11-18-amazon-hardbacks.json#ailgl-002-ai-bill-of-rights"
-      },
-      {
-        "name": "Storytel",
-        "url": "https://www.storytel.com/fi/books/blueprint-for-an-ai-bill-of-rights-making-automated-systems-work-for-the-american-people-15586904",
-        "type": "book",
-        "format": "ebook"
-      }
-    ]
   },
   {
     "id": "bliss-001-shut-up-brain",
