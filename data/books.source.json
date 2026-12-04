@@ -1,10 +1,10 @@
 {
   "catalogue_repository": "https://github.com/KwaliaAI/catalog",
-  "catalogue_commit": "dcc790738a9e8f3097bc833db00992919848cdfc",
+  "catalogue_commit": "1a1334305546fcc88a331f5dfeb74b695789a064",
   "catalogue_file": "data/catalog.json",
-  "catalogue_sha256": "d8325348cdc8985283463473004ed33b2f5a0d030ecfb09015c0431a4bfa21f1",
+  "catalogue_sha256": "8af01df7227dc6a345d442fd77e9994f8a821197552b28a60679a87099f5e9c2",
   "overlay_sha256": "bb342ec808cfc9ddc6b9462ba916c149cd9e5b0c850bf10a10930731f7ef01d8",
-  "books_sha256": "9a17f81722be05245c028c20786acab7d7e3cd7a276c1dfbc27c1d67aa2429e8",
+  "books_sha256": "54fa76191c6232b11f7ee1d5679b6da087ab3a5b7f015a352946114f184382b9",
   "decisions": [
     {
       "id": "udair",
