@@ -1,10 +1,10 @@
 {
   "catalogue_repository": "https://github.com/KwaliaAI/catalog",
-  "catalogue_commit": "2402329bd510134fafd57c8106e48a0f656ba04e",
+  "catalogue_commit": "dcc790738a9e8f3097bc833db00992919848cdfc",
   "catalogue_file": "data/catalog.json",
-  "catalogue_sha256": "2b2df0fd6b21b6f7a9f2eb79f131e46b78e4ec72be44d41387af570df4c87a94",
-  "overlay_sha256": "ca5c7edc7f0502c27c4115754b747b449ac02599b2d4aa89d6737ac4253aeede",
-  "books_sha256": "417ae9aa317709633879f24ab44ad01579965ddfb948f3ef4a30520e7392d844",
+  "catalogue_sha256": "d8325348cdc8985283463473004ed33b2f5a0d030ecfb09015c0431a4bfa21f1",
+  "overlay_sha256": "bb342ec808cfc9ddc6b9462ba916c149cd9e5b0c850bf10a10930731f7ef01d8",
+  "books_sha256": "9a17f81722be05245c028c20786acab7d7e3cd7a276c1dfbc27c1d67aa2429e8",
   "decisions": [
     {
       "id": "udair",
@@ -266,18 +266,30 @@
     },
     {
       "id": "bliss-008-the-rim",
-      "included": false,
-      "reason": "other imprint"
+      "included": true,
+      "visible": true,
+      "channels": [
+        "bookwire"
+      ],
+      "legacyVisible": false
     },
     {
       "id": "bliss-009-the-radio-room",
-      "included": false,
-      "reason": "other imprint"
+      "included": true,
+      "visible": true,
+      "channels": [
+        "bookwire"
+      ],
+      "legacyVisible": false
     },
     {
       "id": "bliss-010-the-cable-room",
-      "included": false,
-      "reason": "other imprint"
+      "included": true,
+      "visible": true,
+      "channels": [
+        "bookwire"
+      ],
+      "legacyVisible": false
     },
     {
       "id": "bliss-002-machines-purring-8h",

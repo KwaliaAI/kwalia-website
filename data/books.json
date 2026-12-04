@@ -1168,7 +1168,12 @@
         "isbn": "978-1-917717-79-3"
       }
     ],
-    "prices": [],
+    "prices": [
+      {
+        "type": "audiobook",
+        "amount": "£7.99"
+      }
+    ],
     "status": "published",
     "stores": [
       {
@@ -1273,7 +1278,12 @@
         "isbn": "978-1-917717-81-6"
       }
     ],
-    "prices": [],
+    "prices": [
+      {
+        "type": "audiobook",
+        "amount": "£7.99"
+      }
+    ],
     "status": "published",
     "stores": [
       {
@@ -1354,6 +1364,129 @@
     ],
     "tag": {
       "en": "Actual Mars"
+    }
+  },
+  {
+    "id": "bliss-008-the-rim",
+    "imprint": "Kwalia Bliss",
+    "datePublished": "2026-11-26",
+    "title": {
+      "en": "The Rim"
+    },
+    "authors": [
+      "Kwalia Bliss"
+    ],
+    "coverImage": {
+      "en": "assets/9781917717939.jpg"
+    },
+    "synopsis": {
+      "en": "You've got the cheap cabin on the outside of the spaceship, the one with the window. Your overalls are on the hook. Now and then a piece of the spaceship the size of a cathedral swings past the glass, and you hear it in your left ear first. Somewhere past the middle, a long way off, somebody drops something heavy. Nobody's said sorry yet. It's on Kwalia Bliss."
+    },
+    "formats": [
+      {
+        "type": "audiobook",
+        "isbn": "978-1-917717-93-9"
+      }
+    ],
+    "prices": [
+      {
+        "type": "audiobook",
+        "amount": "£7.99"
+      }
+    ],
+    "status": "published",
+    "stores": [
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/audiobook/the-rim/id6838827276",
+        "type": "audiobook",
+        "format": "audiobook"
+      }
+    ],
+    "tag": {
+      "en": "Spaceship Cabin Ambience"
+    }
+  },
+  {
+    "id": "bliss-009-the-radio-room",
+    "imprint": "Kwalia Bliss",
+    "datePublished": "2026-11-28",
+    "title": {
+      "en": "Off-World Radio"
+    },
+    "authors": [
+      "Kwalia Bliss"
+    ],
+    "coverImage": {
+      "en": "assets/9781917717946.jpg"
+    },
+    "synopsis": {
+      "en": "The spaceship's radio has been left on in case anyone calls. Nobody has. Once in a while it clears its throat, crackles for a few seconds with nobody behind it, and goes back to waiting. We checked, and it's plugged in. Whoever had the shift before you says it was the same for them, and the one before that said so too. It's on Kwalia Bliss."
+    },
+    "formats": [
+      {
+        "type": "audiobook",
+        "isbn": "978-1-917717-94-6"
+      }
+    ],
+    "prices": [
+      {
+        "type": "audiobook",
+        "amount": "£7.99"
+      }
+    ],
+    "status": "published",
+    "stores": [
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/audiobook/off-world-radio/id6839140990",
+        "type": "audiobook",
+        "format": "audiobook"
+      }
+    ],
+    "tag": {
+      "en": "Spaceship Radio Static"
+    }
+  },
+  {
+    "id": "bliss-010-the-cable-room",
+    "imprint": "Kwalia Bliss",
+    "datePublished": "2026-11-30",
+    "title": {
+      "en": "Live Wire"
+    },
+    "authors": [
+      "Kwalia Bliss"
+    ],
+    "coverImage": {
+      "en": "assets/9781917717953.jpg"
+    },
+    "synopsis": {
+      "en": "There's a buzz in the cables behind the panel that comes and goes. It rises, fizzes a bit and dies back down, then comes back for another go. Somebody reported it back when the spaceship was new, and it's still on the repair list. Meanwhile the spaceship's low hum carries on underneath, and headphones bring it up. It's on Kwalia Bliss."
+    },
+    "formats": [
+      {
+        "type": "audiobook",
+        "isbn": "978-1-917717-95-3"
+      }
+    ],
+    "prices": [
+      {
+        "type": "audiobook",
+        "amount": "£7.99"
+      }
+    ],
+    "status": "published",
+    "stores": [
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/audiobook/live-wire/id6839152386",
+        "type": "audiobook",
+        "format": "audiobook"
+      }
+    ],
+    "tag": {
+      "en": "Spaceship Electrical Hum"
     }
   }
 ]

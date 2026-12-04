@@ -577,6 +577,39 @@
       "synopsis": {
         "en": "We've never gone further for a recording, and we didn't even go. NASA's Perseverance rover did, and it took a microphone.\n\nNASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaero"
       }
+    },
+    "bliss-008-the-rim": {
+      "title": {
+        "en": "The Rim"
+      },
+      "tag": {
+        "en": "Spaceship Cabin Ambience"
+      },
+      "synopsis": {
+        "en": "You've got the cheap cabin on the outside of the spaceship, the one with the window. Your overalls are on the hook. Now and then a piece of the spaceship the size of a cathedral swings past the glass, and you hear it in your left ear first. Somewhere past the middle, a long way off, somebody drops something heavy. Nobody's said sorry yet. It's on Kwalia Bliss."
+      }
+    },
+    "bliss-009-the-radio-room": {
+      "title": {
+        "en": "Off-World Radio"
+      },
+      "tag": {
+        "en": "Spaceship Radio Static"
+      },
+      "synopsis": {
+        "en": "The spaceship's radio has been left on in case anyone calls. Nobody has. Once in a while it clears its throat, crackles for a few seconds with nobody behind it, and goes back to waiting. We checked, and it's plugged in. Whoever had the shift before you says it was the same for them, and the one before that said so too. It's on Kwalia Bliss."
+      }
+    },
+    "bliss-010-the-cable-room": {
+      "title": {
+        "en": "Live Wire"
+      },
+      "tag": {
+        "en": "Spaceship Electrical Hum"
+      },
+      "synopsis": {
+        "en": "There's a buzz in the cables behind the panel that comes and goes. It rises, fizzes a bit and dies back down, then comes back for another go. Somebody reported it back when the spaceship was new, and it's still on the repair list. Meanwhile the spaceship's low hum carries on underneath, and headphones bring it up. It's on Kwalia Bliss."
+      }
     }
   },
   "deferred_updates": {

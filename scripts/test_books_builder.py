@@ -9,6 +9,21 @@ from build_books_json import ROOT, announcement_html, build_row, encode, generat
 
 
 class BooksBuilderTests(unittest.TestCase):
+    def test_bliss_imprint_uses_observed_channels_for_visibility(self):
+        row = {"title_id": "bliss-example", "title": "Approved sound",
+               "imprint": "kwalia-bliss", "series_title": "Kwalia Bliss",
+               "language": "eng", "isbn_audio": "9781917717939",
+               "blurb_300": "Approved retailer description.",
+               "channel_delivery_status": {"bookwire": {"status": "live"}}}
+        books, decisions = generate([row], self.overlay)
+        self.assertEqual(books[0]["imprint"], "Kwalia Bliss")
+        self.assertEqual(books[0]["formats"][0]["type"], "audiobook")
+        self.assertTrue(decisions[0]["visible"])
+        row["channel_delivery_status"]["bookwire"]["status"] = "accepted"
+        books, decisions = generate([row], self.overlay)
+        self.assertFalse(books[0]["siteVisible"])
+        self.assertFalse(decisions[0]["visible"])
+
     def setUp(self):
         self.overlay = json.loads((ROOT / "data/books.overrides.json").read_bytes())
         self.row = {"title_id": "example", "title": "Approved title", "imprint": "kwalia-books",

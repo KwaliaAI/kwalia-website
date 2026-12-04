@@ -292,7 +292,7 @@ def generate(rows, overlay):
         legacy = next((r for r in overlay["legacy_rows"] if r["id"] == tid), {})
         legacy_visible = legacy.get("legacyVisible") is True
         reason = None
-        if row.get("imprint") != "kwalia-books":
+        if row.get("imprint") not in ("kwalia-books", "kwalia-bliss"):
             reason = "other imprint"
         elif row.get("language") not in (None, "eng", "en"):
             reason = "translation edition; approved bilingual overlay is the site surface"
