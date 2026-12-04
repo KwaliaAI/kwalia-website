@@ -1,8 +1,8 @@
 {
   "catalogue_repository": "https://github.com/KwaliaAI/catalog",
-  "catalogue_commit": "4e852e00fbb7adf8ebcb8bc8f35be238a75d34ff",
+  "catalogue_commit": "ea8e86314e0765666cf872198a058cd010156dc8",
   "catalogue_file": "data/catalog.json",
-  "catalogue_sha256": "c951914b794432669dd9e23473376af2559eb0f59fa006219b54b9f089307421",
+  "catalogue_sha256": "c769d11b40e8f2b3fa68837d77aa0c122ee8cdf94faa0e4b4a7d16ca4de0f687",
   "overlay_sha256": "bb342ec808cfc9ddc6b9462ba916c149cd9e5b0c850bf10a10930731f7ef01d8",
   "books_sha256": "bbce234898bba0db2ac9ac05899abf9c2c7dcbe5f55969bf4fc3de37e77a8d95",
   "decisions": [
