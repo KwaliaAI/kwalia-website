@@ -643,6 +643,7 @@
                 const synopsis = bliss && (book.synopsis[lang] || book.synopsis.en);
                 const synopsisHTML = synopsis ? `<div class="font-f2 text-sm text-c2/80 text-center">${synopsis.split('\n').filter(p => p.trim()).map(p => `<p>${p}</p>`).join('')}</div>` : '';
                 const storesHTML = bliss ? `<div class="flex flex-wrap justify-center gap-3">${(book.stores || []).map((store, index) => `<a href="${store.url}" data-card-store-index="${index}" target="_blank" rel="noopener noreferrer" class="font-f2 text-sm text-c2/80 hover:text-c3">${store.name}</a>`).join('')}</div>` : '';
+                const audioPrice = bliss && (book.prices || []).find(price => price.type === 'audiobook');
 
                 return `
                     <div class="flex flex-col gap-4 cursor-pointer book-item" data-book-id="${book.id}">
@@ -654,6 +655,7 @@
                             ${bookStatus ? `<p class="font-f3 text-xs uppercase tracking-[0.18em] text-c3 mt-2">${bookStatus}</p>` : ''}
                         </div>
                         ${synopsisHTML}
+                        ${audioPrice ? `<p class="font-f2 text-sm text-center text-c2/80">${audioPrice.amount}</p>` : ''}
                         ${storesHTML}
                     </div>`;
             }
