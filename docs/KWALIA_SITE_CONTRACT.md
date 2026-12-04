@@ -230,3 +230,7 @@ Guides (ES Guías) follows the existing collection-anchor pattern: /#guides and 
 This commission retains the deployed Volume6 synopsis through the existing deferred_updates overlay (now permitting synopsis) because the catalogue received a separate approved copy update after the last site deploy. Remove this bounded hold when that website-copy update is commissioned; no catalogue copy is reverted.
 
 3 December correction: this section has a heading and book card only, with no description. The display name is `catalogue_guides.title` in `data/i18n/{en,es}.json`; the heading and both homepage navigation links use that same key. Rename those two locale values only. The `guides` anchor and `Guides` presentation imprint are stable internal identifiers, not display-name sources.
+
+## Approved launch rail —4December2026
+
+For the bounded Founder-approved launch, `books.overrides.json` selects `announcement_id` and `announcement_key`; the builder reads the exact EN/ES values from `data/i18n`. Generated book data and the HTML fallback remain builder-owned. Claude on Claude uses the approved English line in both languages. No timer changes the strip: every switch needs GM’s piece-specific release line. Remove the override when this launch ends.

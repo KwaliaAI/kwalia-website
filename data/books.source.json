@@ -3,8 +3,8 @@
   "catalogue_commit": "ea8e86314e0765666cf872198a058cd010156dc8",
   "catalogue_file": "data/catalog.json",
   "catalogue_sha256": "c769d11b40e8f2b3fa68837d77aa0c122ee8cdf94faa0e4b4a7d16ca4de0f687",
-  "overlay_sha256": "bb342ec808cfc9ddc6b9462ba916c149cd9e5b0c850bf10a10930731f7ef01d8",
-  "books_sha256": "bbce234898bba0db2ac9ac05899abf9c2c7dcbe5f55969bf4fc3de37e77a8d95",
+  "overlay_sha256": "efcd568eff60459c89639cbd5bb28e7285af474c32e1502728da580c3edc323a",
+  "books_sha256": "f77551b484e397d3ab66a958f71302f4ef09d39a8d88bc2f74369585cd086179",
   "decisions": [
     {
       "id": "udair",

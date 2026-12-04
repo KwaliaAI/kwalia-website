@@ -285,6 +285,11 @@ class BooksBuilderTests(unittest.TestCase):
         self.assertNotIn("announcement", books[0])
         pinned = next(b for b in books if b.get("announcement"))
         self.assertEqual(pinned["id"], older["title_id"])
+        key = self.overlay.get("announcement_key")
+        if key:
+            expected = {lang: json.loads((ROOT / "data/i18n" / (lang + ".json")).read_bytes())[key]
+                        for lang in ("en", "es")}
+            self.assertEqual(pinned["announcement"], expected)
         html = announcement_html('<a id="latest-release" href="#old">Old</a>', books)
         self.assertIn('#' + older["title_id"], html)
 

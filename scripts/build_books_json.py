@@ -337,7 +337,9 @@ def generate(rows, overlay):
     announcement_id = overlay.get("announcement_id")
     latest = latest_announcement([b for b in books if b["id"] == announcement_id] if announcement_id else books)
     if latest:
-        latest[0]["announcement"] = latest[1]
+        key = overlay.get("announcement_key") if announcement_id else None
+        latest[0]["announcement"] = ({lang: json.loads((ROOT / "data/i18n" / (lang + ".json")).read_bytes())[key]
+                                      for lang in ("en", "es")} if key else latest[1])
     return books, decisions
 
 
