@@ -112,6 +112,14 @@
         "format": "hardcover",
         "isbn": "9781996014134",
         "evidence": "docs/launch/2026-12-03-claude-on-claude/README.md"
+      },
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/claude-on-claude/id6842993499",
+        "type": "book",
+        "format": "ebook",
+        "isbn": "9781996014141",
+        "evidence": "docs/reconciliation/2026-12-05-launch-links-prices.json"
       }
     ],
     "announcement": {
