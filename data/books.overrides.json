@@ -630,7 +630,7 @@
       }
     }
   },
-  "announcement_id": "ailgl-006-uk-ai-law",
-  "announcement_authority": "Founder-approved launch text; GM build-only brief 4 Dec 2026. Separate release line required.",
-  "announcement_key": "announcement.vol6"
+  "announcement_id": "claude-on-claude",
+  "announcement_authority": "Founder-approved launch text; GM release line 5 Dec 2026. Vol 6 returns 14 Dec only on GM release; no automation.",
+  "announcement_key": "announcement.coc"
 }
