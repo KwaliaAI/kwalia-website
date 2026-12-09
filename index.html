@@ -480,7 +480,7 @@
                     </div>
 
                 </div>
-                <p class="mt-16 font-f2 text-sm text-c2/80" data-key="press.contact">For media inquiries, please contact hello@kwalia.ai</p>
+                <p class="mt-16 font-f2 text-sm text-c2/80" data-key="press.contact">For media inquiries, please contact <a data-email-user="hello" data-email-domain="kwalia" data-email-tld="ai"></a><noscript>hello at kwalia dot ai</noscript></p>
             </div>
         </section>
 
@@ -1173,6 +1173,7 @@
                         el.innerHTML = value;
                     }
                 });
+                revealContactEmails();
                 document.querySelectorAll('[data-key-placeholder]').forEach(el => { if (content[lang][el.getAttribute('data-key-placeholder')]) { el.placeholder = content[lang][el.getAttribute('data-key-placeholder')]; } });
 
                 // Press links logic (nota: no existe versión ES de AI Rights, usa EN como fallback)
@@ -1385,6 +1386,16 @@
                 else setTimeout(loadPortrait, 200);
             }); });
         }, { once: true });
+    </script>
+    <script>
+        function revealContactEmails() {
+            document.querySelectorAll('a[data-email-user]').forEach(link => {
+                const address = link.dataset.emailUser + '@' + link.dataset.emailDomain + '.' + link.dataset.emailTld;
+                link.textContent = address;
+                link.href = 'mailto:' + address;
+            });
+        }
+        revealContactEmails();
     </script>
 </body>
 </html>
