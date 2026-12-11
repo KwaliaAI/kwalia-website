@@ -1,8 +1,8 @@
 {
   "catalogue_repository": "https://github.com/KwaliaAI/catalog",
-  "catalogue_commit": "812f80c849e8e538c9b7aa7c3a467f1eb1b702d7",
+  "catalogue_commit": "f1a91284ee13c191395638f086a5ce070df40088",
   "catalogue_file": "data/catalog.json",
-  "catalogue_sha256": "2e1d065c1f4f14937f502f51fc5328b761780bfc6b03d143aae872105cf8e0af",
+  "catalogue_sha256": "ce9ff61f76a03025a65c9a3691b0449fba1e356cfb6c6fb981ca89ec8eb252ad",
   "overlay_sha256": "3e74a0126d074b16debe4f7e91916a28eda3e683ba60c67e40d44da4ec455ef0",
   "books_sha256": "3ca411484b2f59711f33c5e1af7334e2c7d5be39ec0f494743587c1d52fc8220",
   "decisions": [
@@ -314,6 +314,21 @@
         "amazon-kdp"
       ],
       "legacyVisible": false
+    },
+    {
+      "id": "akm-005-hard-launch",
+      "included": false,
+      "reason": "other imprint"
+    },
+    {
+      "id": "hailey-boone-006-snow-line",
+      "included": false,
+      "reason": "other imprint"
+    },
+    {
+      "id": "casey-blake-003-odd-numbers",
+      "included": false,
+      "reason": "other imprint"
     }
   ]
 }
