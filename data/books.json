@@ -57,7 +57,11 @@
         "isbn": "9781996014158",
         "evidence": "docs/launch/2026-12-03-vol6-day1/day1-public-uk-hc.json"
       }
-    ]
+    ],
+    "announcement": {
+      "en": "New: UK AI Law, December 2026 Edition",
+      "es": "Novedad: UK AI Law, edición de diciembre de 2026"
+    }
   },
   {
     "id": "claude-on-claude",
@@ -121,11 +125,7 @@
         "isbn": "9781996014141",
         "evidence": "docs/reconciliation/2026-12-05-launch-links-prices.json"
       }
-    ],
-    "announcement": {
-      "en": "New book: Claude on Claude, the beginner's guide to Claude AI",
-      "es": "New book: Claude on Claude, the beginner's guide to Claude AI"
-    }
+    ]
   },
   {
     "id": "openai-model-spec",
