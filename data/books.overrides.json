@@ -630,7 +630,7 @@
       }
     }
   },
-  "announcement_id": "claude-on-claude",
-  "announcement_authority": "Founder-approved launch text; GM release line 5 Dec 2026. Vol 6 returns 14 Dec only on GM release; no automation.",
-  "announcement_key": "announcement.coc"
+  "announcement_id": "ailgl-006-uk-ai-law",
+  "announcement_authority": "Founder approved the Vol 6 text on 4 Dec. Scheduled return 14–20 Dec 2026. Manual changes only.",
+  "announcement_key": "announcement.vol6"
 }
