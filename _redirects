@@ -1,5 +1,7 @@
 # The historical builder input contains retired shop URLs. Serve the current catalogue.
 /data/books.overrides.json /data/books.json 302!
+# Preserve the rollback copy in Git while serving the current essay.
+/archive/spanish-before-2026-09-24/velocidad-de-escape.html.gz /essays/velocidad-de-escape 302!
 /essays/ejemplo-de-ensayo /essays/ 301!
 /essays/ejemplo-de-ensayo.html /essays/ 301!
 /essays/example-essay /essays/ 301!
