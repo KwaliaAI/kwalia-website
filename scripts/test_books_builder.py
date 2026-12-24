@@ -49,6 +49,21 @@ class BooksBuilderTests(unittest.TestCase):
         self.assertEqual(books[0]["stores"][0]["name"], "Amazon")
         self.assertEqual(books[0]["stores"][-1]["name"], "Heise")
 
+    def test_mindkind_uses_one_apple_button_for_both_isbns(self):
+        def edition(tid, language, isbn):
+            shop = {"name": "Apple Books", "url": "https://example.com/" + language, "type": "book"}
+            return {**self.row, "title_id": tid, "language": language, "isbn_eb": isbn,
+                    "distribution_plan": {"ebook": {"platform_links": [shop]}}}
+
+        rows = [edition("mindkind", "eng", "9781917717137"), edition("mindkind-es", "spa", "9781917717090")]
+        books, _ = generate(rows, self.overlay)
+        self.assertEqual([b["id"] for b in books], ["mindkind"])
+        apple, = [s for s in books[0]["stores"] if s["name"] == "Apple Books"]
+        self.assertEqual((apple["url"], apple["urlEs"]), ("https://example.com/eng", "https://example.com/spa"))
+        ebook = next(f for f in books[0]["formats"] if f["type"] == "ebook")
+        self.assertEqual(ebook["isbnEs"], "978-1-917717-09-0")
+        self.assertNotIn("urlEs", generate(rows[:1], self.overlay)[0][0]["stores"][0])
+
     def test_removed_hardback_does_not_restore_stale_kindle(self):
         stale = {"name": "Amazon", "url": "https://www.amazon.com/dp/B0FHMDY8QS", "type": "book"}
         asin = "1917717199"

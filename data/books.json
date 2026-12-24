@@ -48,7 +48,14 @@
       }
     ],
     "status": "published",
-    "stores": [],
+    "stores": [
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/uk-ai-law/id6842429044",
+        "type": "book",
+        "format": "ebook"
+      }
+    ],
     "announcement": {
       "en": "New: UK AI Law, December 2026 Edition",
       "es": "Novedad: UK AI Law, edición de diciembre de 2026"
@@ -290,6 +297,12 @@
     "status": "published",
     "stores": [
       {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/us-state-ai-laws/id6832679951",
+        "type": "book",
+        "format": "ebook"
+      },
+      {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/us-state-ai-laws-selected-statutes-15645581",
         "type": "book",
@@ -347,7 +360,14 @@
       }
     ],
     "status": "published",
-    "stores": []
+    "stores": [
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/the-nist-ai-risk-management-framework/id6841022786",
+        "type": "book",
+        "format": "ebook"
+      }
+    ]
   },
   {
     "id": "ailgl-004-china-ai-rules",
@@ -400,6 +420,12 @@
     ],
     "status": "published",
     "stores": [
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/chinas-ai-regulations-bilingual/id6831364465",
+        "type": "book",
+        "format": "ebook"
+      },
       {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/chinas-ai-regulations-bilingual-five-regulations-in-chinese-and-english-15615428",
@@ -459,6 +485,12 @@
     "status": "published",
     "stores": [
       {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/blueprint-for-an-ai-bill-of-rights/id6830005578",
+        "type": "book",
+        "format": "ebook"
+      },
+      {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/blueprint-for-an-ai-bill-of-rights-making-automated-systems-work-for-the-american-people-15586904",
         "type": "book",
@@ -517,6 +549,12 @@
     "status": "published",
     "stores": [
       {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/the-eu-ai-act/id6830005910",
+        "type": "book",
+        "format": "ebook"
+      },
+      {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/the-eu-ai-act-the-unabridged-text-of-regulation-eu-2024-1689-15586907",
         "type": "book",
@@ -562,6 +600,12 @@
       }
     ],
     "stores": [
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/synthropology/id6830665765",
+        "type": "book",
+        "format": "ebook"
+      },
       {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/synthropology-a-new-science-of-synthetic-culture-15601301",
@@ -740,6 +784,12 @@
     ],
     "stores": [
       {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/claudes-constitution/id6774715252",
+        "type": "book",
+        "format": "ebook"
+      },
+      {
         "name": "Google Play",
         "url": "https://play.google.com/store/audiobooks/details?id=AQAAAEAaaQ4pBM",
         "type": "audiobook"
@@ -777,7 +827,8 @@
     "formats": [
       {
         "type": "ebook",
-        "isbn": "978-1-917717-13-7"
+        "isbn": "978-1-917717-13-7",
+        "isbnEs": "978-1-917717-09-0"
       },
       {
         "type": "audiobook",
@@ -791,8 +842,10 @@
     "stores": [
       {
         "name": "Apple Books",
-        "url": "https://books.apple.com/cl/book/mindkind-the-cognitive-community/id6748483156",
-        "type": "book"
+        "url": "https://books.apple.com/gb/book/mindkind-the-cognitive-community/id6748483156",
+        "type": "book",
+        "format": "ebook",
+        "urlEs": "https://books.apple.com/gb/book/mindkind-la-comunidad-cognitiva/id6748348404"
       },
       {
         "name": "Storytel",
@@ -856,6 +909,12 @@
         "format": "hardcover",
         "isbn": "9781917717007",
         "evidence": "docs/reconciliation/2026-11-18-amazon-hardbacks.json#udair"
+      },
+      {
+        "name": "Apple Books",
+        "url": "https://books.apple.com/gb/book/universal-declaration-of-ai-rights/id6743074188",
+        "type": "book",
+        "format": "ebook"
       },
       {
         "name": "Kobo",

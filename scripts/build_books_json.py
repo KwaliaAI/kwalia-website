@@ -341,6 +341,22 @@ def generate(rows, overlay):
     source_rows = {row["title_id"]: row for row in rows}
     for book in books:
         links = single_amazon(book.get("stores", []), source_rows[book["id"]])
+        # Mindkind has one bilingual panel and two separately sold editions.
+        if book["id"] == "mindkind":
+            def apple_ebook(tid):
+                return next((s for s in retailer_links(source_rows.get(tid, {}))
+                             if s["name"] == "Apple Books" and s["format"] == "ebook"), None)
+
+            english = apple_ebook("mindkind")
+            spanish = apple_ebook("mindkind-es")
+            if english:
+                links = [s for s in links if not (s["name"] == "Apple Books" and s["type"] == "book")]
+                if spanish:
+                    english["urlEs"] = spanish["url"]
+                    for edition in book["formats"]:
+                        if edition["type"] == "ebook":
+                            edition["isbnEs"] = dashed(source_rows["mindkind-es"]["isbn_eb"])
+                links.append(english)
         book["stores"] = sorted(links, key=store_priority)
     order = {r["id"]: n for n, r in enumerate(overlay["legacy_rows"])}
     books.sort(key=lambda row: order.get(row["id"], len(order)))

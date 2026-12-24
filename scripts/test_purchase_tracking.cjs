@@ -68,7 +68,8 @@ const root = path.resolve(__dirname, '..');
                 await page.locator(`[data-book-id="${book.id}"]`).click();
                 for (const [index, store] of book.stores.entries()) {
                     if (store.name === 'Amazon') assert.equal(new URL(store.url).hostname, 'www.amazon.com');
-                    await clickAndCheck(`[data-store-index="${index}"]`, book, store);
+                    const url = lang === 'es' && store.urlEs || store.url;
+                    await clickAndCheck(`[data-store-index="${index}"]`, book, { ...store, url });
                     checked++;
                 }
                 await page.locator('#close-modal').click();
