@@ -956,11 +956,12 @@
                 const storeLinkHTML = (store, index) => {
                     const format = store.format && content[lang][`format.${store.format}`];
                     const label = format ? `${store.name} · ${format}` : store.name;
-                    return `<a href="${store.url}" data-store-index="${index}" id="buy-${book.id}-${store.type}-${index}" target="_blank" rel="noopener noreferrer" class="${book.imprint === 'Kwalia Bliss' ? 'font-f2 text-sm text-c2/80 hover:text-c3' : 'font-f2 bg-c3 text-c4 font-bold py-2 px-4 rounded-md inline-block text-sm hover:opacity-90 transition-opacity'}">${label}</a>`;
+                    const url = lang === 'es' && store.urlEs || store.url;
+                    return `<a href="${url}" data-store-index="${index}" id="buy-${book.id}-${store.type}-${index}" target="_blank" rel="noopener noreferrer" class="${book.imprint === 'Kwalia Bliss' ? 'font-f2 text-sm text-c2/80 hover:text-c3' : 'font-f2 bg-c3 text-c4 font-bold py-2 px-4 rounded-md inline-block text-sm hover:opacity-90 transition-opacity'}">${label}</a>`;
                 };
                 const bookStoresHTML = (book.stores || []).map((store, index) => store.type === 'book' ? storeLinkHTML(store, index) : '').filter(Boolean).join(' ');
                 const audioStoresHTML = (book.stores || []).map((store, index) => store.type === 'audiobook' ? storeLinkHTML(store, index) : '').filter(Boolean).join(' ');
-                const formatsHTML = (book.formats || []).map(format => `<div class="font-f2 text-sm text-c2/80"><span class="font-bold">${content[lang][`format.${format.type}`]}:</span> ${format.isbn}</div>`).join('');
+                const formatsHTML = (book.formats || []).map(format => `<div class="font-f2 text-sm text-c2/80"><span class="font-bold">${content[lang][`format.${format.type}`]}:</span> ${lang === 'es' && format.isbnEs || format.isbn}</div>`).join('');
                 const pricesHTML = (book.prices || []).map(price => `<div class="font-f2 text-sm text-c2/80"><span class="font-bold">${content[lang][`format.${price.type}`]}:</span> ${price.amount}</div>`).join('');
                 const detailsHTML = [
                     bookStatus ? `<div class="font-f3 text-xs uppercase tracking-[0.18em] text-c3">${bookStatus}</div>` : '',
