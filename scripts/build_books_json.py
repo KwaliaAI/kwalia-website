@@ -145,6 +145,18 @@ def store_priority(link):
             "" if name in priority else name)
 
 
+# Removed listings confirmed on 24 Dec. Retire individual IDs after a verified return.
+UNAVAILABLE_ASINS = frozenset("""
+1917717156 1917717164 1917717199 1917717229 1917717385 1917717598 1917717601
+191771761X 1917717628 1917717709 1917717717 1917717768 1917717776
+1917717822 1917717830 1917717865 1917717873 1917717903 1917717911
+199601403X 1996014129 1996014137 1996014153 1996014161 1996014188
+1996014196 199601420X B0FH7J2BY3 B0FHHLFYZ7 B0FHMSH265 B0FHQB9Q6W
+B0G7KTMSTM B0GKQB5QNC B0GZHC9NP2 B0H3LL7K5Z B0H6C54HQX B0HKPYS7WV
+B0HQ569Y93 B0HQHG2F8N B0HR19LYVH B0HR247G89 B0HRVN9Q6R B0HTKH9DPL
+""".split())
+
+
 def single_amazon(links, row):
     """GM18Nov correction: one Amazon link, hardback then paperback then existing digital."""
     # Explicit verified catalogue replacements win over stale legacy/deferred
@@ -168,6 +180,9 @@ def single_amazon(links, row):
         # observation exists. ISBN allocation alone never creates a URL.
         selected = next((s for s in links if s["name"].casefold() == "amazon"),
                         next(iter(amazon), None))
+    # Suppress the selected listing without resurfacing a legacy ASIN.
+    if selected and re.split(r"[/#?]", selected["url"].split("/dp/")[-1])[0] in UNAVAILABLE_ASINS:
+        selected = None
     return [s for s in links if s["name"].casefold() != "amazon"] + ([selected] if selected else [])
 
 

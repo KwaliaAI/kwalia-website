@@ -32,7 +32,7 @@ const root = path.resolve(__dirname, '..');
         const page = await context.newPage();
         page.on('pageerror', error => errors.push(error.message));
         await page.goto('https://kwalia.ai/#ailgl-001-eu-ai-act', { waitUntil: 'domcontentloaded' });
-        await page.waitForSelector('#book-modal [href*="amazon"]');
+        await page.waitForSelector('#book-modal [data-store-index]');
         await page.waitForFunction(() => window.google_tag_manager && window.google_tag_manager['GTM-KQZD8VZG']);
         // Wait for the GA destination to initialize before checking its wire event.
         for (let i = 0; i < 100 && !hits.some(h => h.get('en') === 'page_view'); i++) await page.waitForTimeout(100);
@@ -55,13 +55,13 @@ const root = path.resolve(__dirname, '..');
             for (let i = 0; i < 150 && hits.filter(h => h.get('en') === 'purchase_intent').length < count; i++) await page.waitForTimeout(100);
             assert.equal(hits.filter(h => h.get('en') === 'purchase_intent').length, count, 'GTM must forward every click exactly once');
         }
-        let checked = 0;
+        let checked = 0, readerClicks = 0;
         for (const lang of ['en', 'es']) {
             // Use the site's actual card click path and both language versions.
             await page.evaluate(lang => { localStorage.setItem('kwalia-lang', lang); }, lang);
             await page.evaluate(l => history.replaceState(null, '', (l === 'es' ? '/es' : '/') + '#ailgl-001-eu-ai-act'), lang);
             await page.reload({ waitUntil: 'domcontentloaded' });
-            await page.waitForSelector('#book-modal [href*="amazon"]');
+            await page.waitForSelector('#book-modal [data-store-index]');
             await page.locator('#close-modal').click();
             for (const book of books) {
                 if (book.siteVisible === false || !(book.stores || []).length) continue;
@@ -79,7 +79,13 @@ const root = path.resolve(__dirname, '..');
         for (const book of books.filter(b => b.stories)) {
             for (const storyId of book.stories) {
                 await page.evaluate(id => window.openReader(id, 'en'), storyId);
-                const store = book.stores.find(s => s.name === 'Amazon');
+                const store = book.stores.find(s => s.name === 'Amazon' && s.type === 'book');
+                if (!store) {
+                    assert.equal(await page.locator('#reader-buy-link').getAttribute('href'), null);
+                    assert(await page.locator('#reader-buy-link').isHidden());
+                    continue;
+                }
+                readerClicks++;
                 await clickAndCheck('#reader-buy-link', book, store, stories.find(s => s.id === storyId).title.en);
                 checked++;
             }
@@ -88,7 +94,7 @@ const root = path.resolve(__dirname, '..');
         // A catalogue click after a sample must not inherit that sample's title.
         await page.evaluate(() => history.replaceState(null, '', '/#ailgl-001-eu-ai-act'));
         await page.reload({ waitUntil: 'domcontentloaded' });
-        await page.waitForSelector('#book-modal [href*="amazon"]');
+        await page.waitForSelector('#book-modal [data-store-index]');
         const seedBook = books.find(b => b.id === 'ailgl-001-eu-ai-act');
         await page.evaluate(() => window.dataLayer.push({ story_read: 'Previous sample' }));
         await clickAndCheck('[data-store-index="0"]', seedBook, seedBook.stores[0]);
@@ -96,8 +102,8 @@ const root = path.resolve(__dirname, '..');
         const purchases = hits.filter(h => h.get('en') === 'purchase_intent');
         assert.equal(purchases.length, checked + 1, 'Exactly one GA4 purchase_intent request per click');
         assert(purchases.every(h => h.get('tid') === 'G-N4RP2L7569'));
-        assert(purchases.some(h => h.get('ep.book_title') === seedBook.title.en && h.get('ep.store_name') === 'Amazon'));
-        assert(purchases.some(h => h.get('ep.book_title') === books.find(b => b.id === 'your-constitution-claude').title.en), 'Reader attribution must reach GA4');
+        assert(purchases.some(h => h.get('ep.book_title') === seedBook.title.en && h.get('ep.store_name') === seedBook.stores[0].name));
+        assert.equal(purchases.filter(h => h.get('ep.story_read')).length, readerClicks, 'Only active reader links may send story attribution');
         assert.deepEqual(errors, []);
         console.log(JSON.stringify({ mode: process.env.KWALIA_TEST_LIVE ? 'live' : 'local overlay', buttonsChecked: checked + 1, ga4: 'G-N4RP2L7569', event: 'purchase_intent', interceptedPurchaseEvents: purchases.length, errors }, null, 2));
     } finally {

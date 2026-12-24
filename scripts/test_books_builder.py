@@ -49,6 +49,18 @@ class BooksBuilderTests(unittest.TestCase):
         self.assertEqual(books[0]["stores"][0]["name"], "Amazon")
         self.assertEqual(books[0]["stores"][-1]["name"], "Heise")
 
+    def test_removed_hardback_does_not_restore_stale_kindle(self):
+        stale = {"name": "Amazon", "url": "https://www.amazon.com/dp/B0FHMDY8QS", "type": "book"}
+        asin = "1917717199"
+        gone = {"name": "Amazon", "url": f"https://www.amazon.com/dp/{asin}?tag=test", "format": "hardcover"}
+        shop = {"name": "Storytel", "url": "https://example.com/book", "type": "book"}
+        self.assertEqual(single_amazon([gone, stale, shop], self.row), [shop])
+
+    def test_payload_hold_keeps_declaration_and_ingram(self):
+        for asin in ("1917717164", "1917717016", "1917717008", "1917717318"):
+            link = {"name": "Amazon", "url": "https://www.amazon.com/dp/" + asin, "type": "book"}
+            self.assertEqual(single_amazon([link], self.row), [] if asin == "1917717164" else [link])
+
     def test_amazon_prefers_hardback_then_paperback_then_existing_digital(self):
         links = [{"name": "Amazon", "url": "https://www.amazon.com/dp/" + kind, "format": kind}
                  for kind in ["ebook", "paperback", "hardcover"]]
@@ -131,11 +143,11 @@ class BooksBuilderTests(unittest.TestCase):
         self.row.update(enable_for_sale=False, lifecycle_stage="production",
                         channel_delivery_status={"amazon-kdp": {"status": "partially_live"}},
                         draft_metadata={"kdp_format_status": {"ebook": "live", "paperback": "publishing"},
-                                        "kdp_asins": {"ebook": "B0HQ569Y93", "paperback": "1917717717"}})
+                                        "kdp_asins": {"ebook": "B0EXAMPLE1", "paperback": "B0EXAMPLE2"}})
         channels = live_channels(self.row)
         self.assertEqual(channels, ["amazon-kdp"])
         book = build_row(self.row, self.overlay, channels)
-        self.assertEqual([s["url"] for s in book["stores"]], ["https://www.amazon.com/dp/B0HQ569Y93"])
+        self.assertEqual([s["url"] for s in book["stores"]], ["https://www.amazon.com/dp/B0EXAMPLE1"])
 
     def test_fiamma_and_translation_rows_excluded(self):
         fiamma = {**self.row, "title_id": "fiamma", "imprint": "fiamma-books"}

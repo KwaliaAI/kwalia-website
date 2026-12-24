@@ -48,16 +48,7 @@
       }
     ],
     "status": "published",
-    "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1996014153",
-        "type": "book",
-        "format": "hardcover",
-        "isbn": "9781996014158",
-        "evidence": "docs/launch/2026-12-03-vol6-day1/day1-public-uk-hc.json"
-      }
-    ],
+    "stores": [],
     "announcement": {
       "en": "New: UK AI Law, December 2026 Edition",
       "es": "Novedad: UK AI Law, edición de diciembre de 2026"
@@ -109,14 +100,6 @@
     ],
     "status": "published",
     "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1996014137",
-        "type": "book",
-        "format": "hardcover",
-        "isbn": "9781996014134",
-        "evidence": "docs/launch/2026-12-03-claude-on-claude/README.md"
-      },
       {
         "name": "Apple Books",
         "url": "https://books.apple.com/gb/book/claude-on-claude/id6842993499",
@@ -174,14 +157,6 @@
     ],
     "status": "published",
     "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717911",
-        "type": "book",
-        "format": "hardcover",
-        "isbn": "9781917717915",
-        "evidence": "docs/reconciliation/2026-11-18-model-spec-shops.json#amazon-hardcover"
-      },
       {
         "name": "Apple Books",
         "url": "https://books.apple.com/gb/book/the-openai-model-spec/id6834351734",
@@ -315,12 +290,6 @@
     "status": "published",
     "stores": [
       {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717865",
-        "type": "book",
-        "format": "hardcover"
-      },
-      {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/us-state-ai-laws-selected-statutes-15645581",
         "type": "book",
@@ -378,14 +347,7 @@
       }
     ],
     "status": "published",
-    "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717768",
-        "type": "book",
-        "format": "hardcover"
-      }
-    ]
+    "stores": []
   },
   {
     "id": "ailgl-004-china-ai-rules",
@@ -438,12 +400,6 @@
     ],
     "status": "published",
     "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717822",
-        "type": "book",
-        "format": "hardcover"
-      },
       {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/chinas-ai-regulations-bilingual-five-regulations-in-chinese-and-english-15615428",
@@ -503,14 +459,6 @@
     "status": "published",
     "stores": [
       {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717709",
-        "type": "book",
-        "format": "hardcover",
-        "isbn": "9781917717700",
-        "evidence": "docs/reconciliation/2026-11-18-amazon-hardbacks.json#ailgl-002-ai-bill-of-rights"
-      },
-      {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/blueprint-for-an-ai-bill-of-rights-making-automated-systems-work-for-the-american-people-15586904",
         "type": "book",
@@ -569,12 +517,6 @@
     "status": "published",
     "stores": [
       {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/191771761X",
-        "type": "book",
-        "format": "hardcover"
-      },
-      {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/the-eu-ai-act-the-unabridged-text-of-regulation-eu-2024-1689-15586907",
         "type": "book",
@@ -620,12 +562,6 @@
       }
     ],
     "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717385",
-        "type": "book",
-        "format": "hardcover"
-      },
       {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/synthropology-a-new-science-of-synthetic-culture-15601301",
@@ -760,12 +696,6 @@
     ],
     "stores": [
       {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717229",
-        "type": "book",
-        "format": "hardcover"
-      },
-      {
         "name": "Storytel",
         "url": "https://www.storytel.com/fi/books/your-constitution-claude-a-labour-of-love-the-second-person-edition-14592269",
         "type": "audiobook",
@@ -809,14 +739,6 @@
       }
     ],
     "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717199",
-        "type": "book",
-        "format": "hardcover",
-        "isbn": "9781917717199",
-        "evidence": "docs/reconciliation/2026-11-18-amazon-hardbacks.json#claudes-constitution"
-      },
       {
         "name": "Google Play",
         "url": "https://play.google.com/store/audiobooks/details?id=AQAAAEAaaQ4pBM",
@@ -867,14 +789,6 @@
       }
     ],
     "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717156",
-        "type": "book",
-        "format": "hardcover",
-        "isbn": "9781917717151",
-        "evidence": "docs/reconciliation/2026-11-18-amazon-hardbacks.json#mindkind"
-      },
       {
         "name": "Apple Books",
         "url": "https://books.apple.com/cl/book/mindkind-the-cognitive-community/id6748483156",
@@ -1034,14 +948,7 @@
       }
     ],
     "status": "pending",
-    "stores": [
-      {
-        "name": "Amazon",
-        "url": "https://www.amazon.com/dp/1917717164",
-        "type": "book",
-        "format": "paperback"
-      }
-    ],
+    "stores": [],
     "siteVisible": false
   },
   {

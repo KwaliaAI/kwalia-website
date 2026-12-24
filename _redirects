@@ -1,3 +1,5 @@
+# The historical builder input contains retired shop URLs. Serve the current catalogue.
+/data/books.overrides.json /data/books.json 302!
 /essays/ejemplo-de-ensayo /essays/ 301!
 /essays/ejemplo-de-ensayo.html /essays/ 301!
 /essays/example-essay /essays/ 301!
